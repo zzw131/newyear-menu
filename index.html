@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>跨年食材名单 · 2026</title>
+  <link rel="icon" href="/assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="/style.css">
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <!-- 侧栏：Collapsible 分组，参考 shadcn/Radix Collapsible -->
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">食</span>
+        <div>
+          <div class="brand-title">跨年聚餐</div>
+          <div class="brand-sub">Personal Workspace</div>
+        </div>
+      </div>
+
+      <div class="sidebar-groups">
+        <div class="collapsible" data-collapsible data-state="open">
+          <button class="collapsible-trigger" type="button" data-collapsible-trigger data-state="open" aria-expanded="true" aria-controls="side-categories">
+            <span>食材分类</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+          <div class="collapsible-content" id="side-categories" data-collapsible-content data-state="open">
+            <div class="collapsible-inner">
+              <nav class="side-nav" id="side-nav"></nav>
+            </div>
+          </div>
+        </div>
+
+        <div class="collapsible" data-collapsible data-state="open">
+          <button class="collapsible-trigger" type="button" data-collapsible-trigger data-state="open" aria-expanded="true" aria-controls="side-tools">
+            <span>辅助操作</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+          <div class="collapsible-content" id="side-tools" data-collapsible-content data-state="open">
+            <div class="collapsible-inner">
+              <div class="side-links">
+                <button class="side-link" id="btn-batch" type="button">批量添加</button>
+                <button class="side-link" id="btn-units" type="button">单位管理</button>
+                <button class="side-link" id="btn-copy" type="button">复制清单</button>
+                <button class="side-link" id="btn-backup" type="button">备份 / 恢复</button>
+                <button class="side-link" id="btn-logs" type="button">修改记录</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="user-chip" id="btn-user" type="button" title="点击修改姓名">
+        <span class="avatar" id="avatar">?</span><span id="user-name">我</span>
+      </button>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <span class="topbar-title">工作台</span>
+        <div class="topbar-right">
+          <div class="presence" id="presence" hidden>
+            <button class="presence-trigger" id="presence-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="presence-popover" title="查看当前在线的人">
+              <span class="presence-avatars" id="presence-avatars"></span>
+              <span class="presence-count" id="presence-count">1 人在线</span>
+              <svg class="presence-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+          <button class="user-chip mobile-user" id="btn-user-m" type="button" title="点击修改姓名">
+            <span class="avatar" id="avatar-m">?</span><span id="user-name-m">我</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="content">
+        <button class="sync-banner" id="sync-banner" type="button" hidden>
+          <span id="sync-banner-text">同步失败，当前显示的可能不是最新数据</span>
+          <span class="sync-retry">点击重试</span>
+        </button>
+
+        <header class="hero">
+          <span class="year-mark"><img class="year-logo" src="/assets/logo.png" alt="跨年头像徽章"><span>2026跨年万岁</span></span>
+          <h1>我的食材清单，让这一桌井然有序</h1>
+          <p class="tagline">烧烤 · 火锅 · 其他，一起把每份食材备齐。</p>
+        </header>
+
+        <nav class="tabs" role="tablist" id="tabs"></nav>
+
+        <section class="quick-card">
+          <div class="search-wrap">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="search" type="search" placeholder="搜索食材、单位、备注或记录人…" autocomplete="off">
+            <span class="kbd">搜索</span>
+          </div>
+        </section>
+
+        <section class="section-head">
+          <div class="section-head-row">
+            <h2 id="head-summary">火锅</h2>
+            <span class="progress-text" id="progress-text"></span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        </section>
+
+        <section class="list-card">
+          <div class="list-toolbar">
+            <div class="filters" id="filters">
+              <button class="chip active" data-filter="all" type="button">全部</button>
+              <button class="chip" data-filter="pending" type="button">待准备</button>
+              <button class="chip" data-filter="ready" type="button">已备好</button>
+            </div>
+            <span class="list-caption" id="list-head"></span>
+          </div>
+          <div class="list" id="list"></div>
+          <div class="empty" id="empty" hidden></div>
+          <div class="loading" id="loading">正在加载…</div>
+        </section>
+
+        <!-- 手机端辅助操作折叠区（同一 Collapsible 组件模式） -->
+        <section class="collapsible mobile-aux" data-collapsible data-state="closed">
+          <button class="collapsible-trigger aux-trigger" type="button" data-collapsible-trigger data-state="closed" aria-expanded="false" aria-controls="mobile-aux-panel">
+            <span>更多操作</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+          <div class="collapsible-content" id="mobile-aux-panel" data-collapsible-content data-state="closed">
+            <div class="collapsible-inner">
+              <div class="aux-grid">
+                <button class="aux-link" id="btn-batch-m" type="button">批量添加</button>
+                <button class="aux-link" id="btn-units-m" type="button">单位管理</button>
+                <button class="aux-link" id="btn-copy-m" type="button">复制清单</button>
+                <button class="aux-link" id="btn-backup-m" type="button">备份 / 恢复</button>
+                <button class="aux-link" id="btn-logs-m" type="button">修改记录</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">多人打开同一链接即可共同编辑 · 每次改动都会留痕</footer>
+      </div>
+    </main>
+  </div>
+
+  <button class="fab-add" id="fab-add" type="button" aria-label="新增食材" title="新增食材"><span class="fab-plus" aria-hidden="true">＋</span></button>
+
+  <div class="name-gate" id="name-gate" hidden>
+    <div class="gate-card">
+      <span class="year-mark"><img class="year-logo" src="/assets/logo.png" alt="跨年头像徽章"><span>2026跨年万岁</span></span>
+      <h2>先报个名字吧</h2>
+      <p>输入姓名后即可进入清单，之后每一次新增、勾选和修改都会记在你的名下。</p>
+      <input id="gate-input" type="text" maxlength="20" placeholder="例如：大炮 / 小明" autocomplete="name">
+      <button class="btn btn-primary gate-btn" id="gate-submit" type="button">进入清单</button>
+      <div class="gate-tip">姓名仅保存在本机浏览器，可随时更换</div>
+    </div>
+  </div>
+
+  <!-- 在线名单弹层挂在 body 末尾，避免被顶栏的 backdrop-filter 合成层影响导致半透明/错位 -->
+  <div class="presence-popover" id="presence-popover" hidden>
+    <div class="presence-popover-head">
+      <span>当前在线</span>
+      <span class="presence-live"><i></i>实时</span>
+    </div>
+    <div class="presence-list" id="presence-list"></div>
+    <div class="presence-foot">打开同一链接的人会实时出现在这里</div>
+  </div>
+
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-handle"></div>
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button class="icon-btn" id="modal-close" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="/app.js"></script>
+</body>
+</html>
