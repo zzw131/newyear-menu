@@ -517,7 +517,7 @@
     const overlay = els.overlay;
     const modal = overlay.querySelector(".modal");
     clearModalStyles(modal);
-    overlay.classList.remove("is-morph-seed", "is-morph-reveal", "is-closing", "is-open");
+    overlay.classList.remove("is-morph-seed", "is-morph-reveal", "is-closing", "is-collapsing", "is-open");
     const useFab = Boolean(fromFab && els.fab);
     overlay.dataset.fromFab = useFab ? "1" : "0";
 
@@ -572,7 +572,7 @@
     clearTimeout(morphTimer);
     const overlay = els.overlay;
     overlay.hidden = true;
-    overlay.classList.remove("is-morph-seed", "is-morph-reveal", "is-closing", "is-open");
+    overlay.classList.remove("is-morph-seed", "is-morph-reveal", "is-closing", "is-collapsing", "is-open");
     clearModalStyles(overlay.querySelector(".modal"));
     revealFabInstantly();
   }
@@ -602,6 +602,8 @@
         modal.style.borderColor = "transparent";
         // 终点与悬浮按钮的投影一致，交接时不会出现阴影跳变
         modal.style.boxShadow = "0 10px 26px rgba(191, 73, 56, .30), 0 2px 8px rgba(191, 73, 56, .16)";
+        // 与窗口收缩同步：+ 号从 0% 透明度逐渐回到按钮圆心并淡入到 100%
+        overlay.classList.add("is-collapsing");
         morphTimer = setTimeout(finishClose, 460);
       }));
     } else {

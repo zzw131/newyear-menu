@@ -672,6 +672,27 @@ button, input, select, textarea { font-family: inherit; }
 .modal-overlay.is-morph-reveal .modal-head,
 .modal-overlay.is-morph-reveal .modal-body { opacity: 1; transition: opacity .24s ease .18s; }
 
+/* 弹窗里的 + 号：与按钮的 + 完全同形同位，展开时随圆变方淡出，收回时随窗口收缩 0% → 100% 淡入回到按钮圆心 */
+.modal-plus {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1;
+  color: #fff;
+  transform: translateY(-1px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .18s ease;
+}
+.modal-overlay.is-morph-seed .modal-plus { opacity: 1; transition: none; }
+.modal-overlay.is-morph-reveal .modal-plus { opacity: 0; transition: opacity .16s ease; }
+.modal-overlay.is-closing .modal-plus { opacity: 0; transition: none; }
+.modal-overlay.is-collapsing .modal-plus { opacity: 1; transition: opacity .46s cubic-bezier(.45, 0, .25, 1); }
+
 .modal-handle { display: none; }
 .modal-head {
   display: flex;
