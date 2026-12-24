@@ -4,7 +4,9 @@
   const CATEGORIES = ["烧烤", "火锅", "其他"];
   const USER_KEY = "newyear_menu_editor";
   const SESSION_KEY = "newyear_menu_session";
-  const SHARE_CODE = new URLSearchParams(location.search).get("sharecode") || "";
+  // 托管网关要求请求带 sharecode 才放行接口；从无 sharecode 的入口（如客户端预览面板）打开时兜底用默认分享码
+  const DEFAULT_SHARE_CODE = "IAWGWRS7XU";
+  const SHARE_CODE = new URLSearchParams(location.search).get("sharecode") || DEFAULT_SHARE_CODE;
   let storageOK = true;
 
   function makeSessionId() {
