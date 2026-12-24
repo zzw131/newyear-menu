@@ -496,6 +496,17 @@
     modal.style.borderRadius = "";
     modal.style.backgroundColor = "";
     modal.style.borderColor = "";
+    modal.style.boxShadow = "";
+  }
+
+  // 收回结束时把按钮的隐藏态瞬间解除：同一帧里由收缩到位的红色圆交接为完整按钮，避免淡入/放大的闪烁
+  function revealFabInstantly() {
+    const fab = els.fab;
+    if (!fab) return;
+    fab.classList.add("is-snap");
+    fab.classList.remove("is-hidden");
+    void fab.offsetWidth;
+    requestAnimationFrame(() => fab.classList.remove("is-snap"));
   }
 
   function openModal(title, fromFab = false, build = null) {
@@ -563,7 +574,7 @@
     overlay.hidden = true;
     overlay.classList.remove("is-morph-seed", "is-morph-reveal", "is-closing", "is-open");
     clearModalStyles(overlay.querySelector(".modal"));
-    if (els.fab) els.fab.classList.remove("is-hidden");
+    revealFabInstantly();
   }
 
   function closeModal() {
@@ -589,6 +600,8 @@
         modal.style.borderRadius = "50%";
         modal.style.backgroundColor = accent;
         modal.style.borderColor = "transparent";
+        // 终点与悬浮按钮的投影一致，交接时不会出现阴影跳变
+        modal.style.boxShadow = "0 10px 26px rgba(191, 73, 56, .30), 0 2px 8px rgba(191, 73, 56, .16)";
         morphTimer = setTimeout(finishClose, 460);
       }));
     } else {

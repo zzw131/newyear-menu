@@ -627,6 +627,8 @@ button, input, select, textarea { font-family: inherit; }
 }
 .fab-add:hover .fab-plus { transform: translateY(-1px) rotate(90deg); }
 .fab-add.is-hidden { opacity: 0; transform: translateY(-50%) scale(.55); pointer-events: none; }
+/* 收回动画结束、窗口与按钮交接的那一帧：按钮直接以完整状态出现，不再播放缩放缓入，避免交接闪烁 */
+.fab-add.is-snap { transition: none !important; }
 
 /* ---------------- 弹窗（由圆形渐变展开） ---------------- */
 .modal-overlay {
@@ -659,7 +661,8 @@ button, input, select, textarea { font-family: inherit; }
               height .46s cubic-bezier(.22, 1, .36, 1),
               border-radius .46s cubic-bezier(.22, 1, .36, 1),
               background-color .46s ease,
-              border-color .46s ease;
+              border-color .46s ease,
+              box-shadow .46s ease;
 }
 .modal-head, .modal-body { opacity: 1; transition: opacity .24s ease; }
 .modal-overlay.is-morph-seed .modal-head,
