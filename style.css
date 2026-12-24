@@ -305,19 +305,19 @@ button, input, select, textarea { font-family: inherit; }
 .year-mark {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: .08em;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .06em;
   color: var(--accent);
   background: var(--accent-soft);
   border-radius: 999px;
-  padding: 3px 13px 3px 4px;
-  margin-bottom: 14px;
+  padding: 6px 22px 6px 7px;
+  margin-bottom: 18px;
 }
 .year-logo {
-  width: 24px;
-  height: 24px;
+  width: 46px;
+  height: 46px;
   border-radius: 50%;
   flex: none;
   display: block;
@@ -802,29 +802,50 @@ button, input, select, textarea { font-family: inherit; }
 .name-gate[hidden] { display: none; }
 .gate-card {
   width: 100%;
-  max-width: 360px;
+  max-width: 440px;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 32px 28px;
-  text-align: left;
+  border-radius: 18px;
+  padding: 44px 36px 36px;
+  text-align: center;
 }
-.gate-card .year-mark { margin-bottom: 16px; }
-.gate-card h2 { margin: 0 0 8px; font-size: 21px; font-weight: 600; }
-.gate-card p { margin: 0 0 20px; font-size: 12.5px; line-height: 1.7; color: var(--muted); }
+/* 登录页：大 logo 居中，标题「2026跨年万岁」放在 logo 正下方 */
+.gate-card .year-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0 auto 26px;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.2;
+}
+.gate-card .year-logo {
+  width: 112px;
+  height: 112px;
+  box-shadow: 0 0 0 8px var(--accent-soft), 0 12px 28px rgba(191, 73, 56, .16);
+}
+.gate-card h2 { margin: 0 0 10px; font-size: 23px; font-weight: 600; }
+.gate-card p { margin: 0 0 22px; font-size: 13.5px; line-height: 1.7; color: var(--muted); }
 .gate-card input {
   width: 100%;
   border: 1px solid var(--line);
   outline: none;
   background: var(--surface);
-  border-radius: 8px;
-  padding: 10px 12px;
-  font-size: 15px;
+  border-radius: 10px;
+  padding: 13px 14px;
+  font-size: 16px;
   color: var(--text);
+  text-align: center;
 }
+.gate-card input::placeholder { text-align: center; }
 .gate-card input:focus { border-color: #D7CFC8; }
-.gate-btn { width: 100%; margin-top: 10px; padding: 10px; font-size: 14px; }
-.gate-tip { margin-top: 12px; font-size: 11px; color: var(--faint); text-align: center; }
+.gate-btn { width: 100%; margin-top: 12px; padding: 13px; font-size: 15px; }
+.gate-tip { margin-top: 14px; font-size: 11.5px; color: var(--faint); text-align: center; }
 
 /* ---------------- 手机端 ---------------- */
 @media (max-width: 860px) {
@@ -877,4 +898,10 @@ button, input, select, textarea { font-family: inherit; }
   .field input, .field select, .field textarea { font-size: 16px; }
   .modal-actions .btn-primary { flex: 1; padding: 11px; }
   .toast { bottom: calc(104px + env(safe-area-inset-bottom)); }
+
+  .year-mark { font-size: 14px; gap: 10px; padding: 5px 16px 5px 6px; margin-bottom: 14px; }
+  .year-logo { width: 40px; height: 40px; }
+  .gate-card { padding: 36px 24px 28px; }
+  .gate-card .year-logo { width: 96px; height: 96px; }
+  .gate-card .year-mark { font-size: 22px; gap: 14px; margin-bottom: 22px; }
 }
