@@ -1,77 +1,49 @@
 {
-  "rev": 64,
-  "next_id": 50,
-  "next_log_id": 65,
+  "rev": 171,
+  "next_id": 79,
+  "next_log_id": 171,
   "items": [
     {
       "id": 1,
       "name": "肥牛卷",
       "category": "火锅",
-      "unit": "g",
-      "qty": "1000",
+      "unit": "斤",
+      "qty": "3",
       "note": "荤菜",
       "ready": false,
       "sort_order": 0,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00",
-      "version": 6,
-      "editor": "大炮"
-    },
-    {
-      "id": 2,
-      "name": "牛眼肉",
-      "category": "火锅",
-      "unit": "盒",
-      "qty": "",
-      "note": "",
-      "ready": false,
-      "sort_order": 1,
-      "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T08:05:04+00:00",
-      "version": 1,
-      "editor": ""
+      "updated_at": "2026-12-24T02:19:21+00:00",
+      "version": 8,
+      "editor": "邹大炮"
     },
     {
       "id": 3,
       "name": "肥羊卷",
       "category": "火锅",
-      "unit": "g",
-      "qty": "800",
+      "unit": "斤",
+      "qty": "3",
       "note": "荤菜",
       "ready": false,
       "sort_order": 2,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00",
-      "version": 2,
-      "editor": "大炮"
-    },
-    {
-      "id": 4,
-      "name": "毛肚",
-      "category": "火锅",
-      "unit": "盒",
-      "qty": "",
-      "note": "",
-      "ready": false,
-      "sort_order": 3,
-      "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T08:05:04+00:00",
-      "version": 1,
-      "editor": ""
+      "updated_at": "2026-12-24T02:19:54+00:00",
+      "version": 3,
+      "editor": "邹大炮"
     },
     {
       "id": 5,
       "name": "宽粉",
       "category": "火锅",
       "unit": "份",
-      "qty": "",
+      "qty": "1",
       "note": "",
-      "ready": false,
+      "ready": true,
       "sort_order": 4,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T08:05:04+00:00",
-      "version": 1,
-      "editor": ""
+      "updated_at": "2026-12-24T07:19:38+00:00",
+      "version": 3,
+      "editor": "邹大炮"
     },
     {
       "id": 6,
@@ -80,26 +52,26 @@
       "unit": "份",
       "qty": "",
       "note": "",
-      "ready": false,
+      "ready": true,
       "sort_order": 5,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T08:05:04+00:00",
-      "version": 1,
-      "editor": ""
+      "updated_at": "2026-12-24T07:26:58+00:00",
+      "version": 2,
+      "editor": "邹大炮"
     },
     {
       "id": 7,
       "name": "午餐肉",
       "category": "火锅",
-      "unit": "盒",
-      "qty": "2",
+      "unit": "340g/一罐",
+      "qty": "1",
       "note": "",
-      "ready": false,
+      "ready": true,
       "sort_order": 6,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00",
-      "version": 2,
-      "editor": "大炮"
+      "updated_at": "2026-12-24T07:20:15+00:00",
+      "version": 4,
+      "editor": "邹大炮"
     },
     {
       "id": 8,
@@ -108,12 +80,12 @@
       "unit": "份",
       "qty": "",
       "note": "",
-      "ready": false,
+      "ready": true,
       "sort_order": 7,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T08:05:04+00:00",
-      "version": 1,
-      "editor": ""
+      "updated_at": "2026-12-24T07:27:17+00:00",
+      "version": 2,
+      "editor": "邹大炮"
     },
     {
       "id": 9,
@@ -122,12 +94,12 @@
       "unit": "斤",
       "qty": "",
       "note": "",
-      "ready": false,
+      "ready": true,
       "sort_order": 8,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T08:05:04+00:00",
-      "version": 1,
-      "editor": ""
+      "updated_at": "2026-12-24T07:27:27+00:00",
+      "version": 2,
+      "editor": "邹大炮"
     },
     {
       "id": 10,
@@ -136,26 +108,12 @@
       "unit": "块",
       "qty": "",
       "note": "",
-      "ready": false,
+      "ready": true,
       "sort_order": 9,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:15:35+00:00",
-      "version": 2,
-      "editor": "女王大人"
-    },
-    {
-      "id": 11,
-      "name": "牛筋丸",
-      "category": "火锅",
-      "unit": "袋",
-      "qty": "2",
-      "note": "",
-      "ready": false,
-      "sort_order": 10,
-      "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:15:41+00:00",
-      "version": 6,
-      "editor": "小倪"
+      "updated_at": "2026-12-24T07:27:34+00:00",
+      "version": 3,
+      "editor": "邹大炮"
     },
     {
       "id": 12,
@@ -164,26 +122,12 @@
       "unit": "袋",
       "qty": "",
       "note": "",
-      "ready": false,
+      "ready": true,
       "sort_order": 11,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T08:05:04+00:00",
-      "version": 1,
-      "editor": ""
-    },
-    {
-      "id": 13,
-      "name": "羊肉串",
-      "category": "烧烤",
-      "unit": "串",
-      "qty": "20",
-      "note": "牛肉 / 羊肉成品串",
-      "ready": false,
-      "sort_order": 12,
-      "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00",
+      "updated_at": "2026-12-24T07:28:05+00:00",
       "version": 2,
-      "editor": "大炮"
+      "editor": "邹大炮"
     },
     {
       "id": 14,
@@ -206,12 +150,12 @@
       "unit": "份",
       "qty": "1",
       "note": "不要辣",
-      "ready": false,
+      "ready": true,
       "sort_order": 14,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:15:09+00:00",
-      "version": 2,
-      "editor": "mzy"
+      "updated_at": "2026-12-24T07:47:46+00:00",
+      "version": 3,
+      "editor": "邹大炮"
     },
     {
       "id": 16,
@@ -229,17 +173,17 @@
     },
     {
       "id": 17,
-      "name": "火锅底料",
+      "name": "火锅底料(名扬)",
       "category": "火锅",
       "unit": "包",
-      "qty": "3",
+      "qty": "2",
       "note": "辣锅 + 清汤",
-      "ready": false,
+      "ready": true,
       "sort_order": 16,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00",
-      "version": 2,
-      "editor": "大炮"
+      "updated_at": "2026-12-24T07:30:47+00:00",
+      "version": 4,
+      "editor": "邹大炮"
     },
     {
       "id": 18,
@@ -248,12 +192,12 @@
       "unit": "份",
       "qty": "1",
       "note": "麻酱、腐乳、韭菜花、蚝油",
-      "ready": false,
+      "ready": true,
       "sort_order": 17,
       "created_at": "2026-12-23T08:05:04+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00",
-      "version": 2,
-      "editor": "大炮"
+      "updated_at": "2026-12-24T08:04:06+00:00",
+      "version": 3,
+      "editor": "邹大炮"
     },
     {
       "id": 20,
@@ -262,12 +206,12 @@
       "unit": "",
       "qty": "",
       "note": "",
-      "ready": false,
+      "ready": true,
       "sort_order": 18,
-      "editor": "女王大人",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:15:42+00:00",
-      "updated_at": "2026-12-23T09:15:42+00:00"
+      "updated_at": "2026-12-24T07:29:34+00:00"
     },
     {
       "id": 23,
@@ -276,12 +220,12 @@
       "unit": "套",
       "qty": "11",
       "note": "原为：一次性纸杯 餐具 杯子 围裙等",
-      "ready": false,
+      "ready": true,
       "sort_order": 19,
-      "editor": "大炮",
-      "version": 2,
+      "editor": "邹大炮",
+      "version": 3,
       "created_at": "2026-12-23T09:25:52+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:47:01+00:00"
     },
     {
       "id": 24,
@@ -290,12 +234,12 @@
       "unit": "斤",
       "qty": "4",
       "note": "饺子",
-      "ready": false,
+      "ready": true,
       "sort_order": 20,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T08:02:58+00:00"
     },
     {
       "id": 25,
@@ -304,12 +248,12 @@
       "unit": "g",
       "qty": "1600",
       "note": "两种口味：猪肉白菜、猪肉韭菜",
-      "ready": false,
+      "ready": true,
       "sort_order": 21,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T08:02:57+00:00"
     },
     {
       "id": 26,
@@ -318,12 +262,12 @@
       "unit": "份",
       "qty": "1",
       "note": "生抽、香醋、香油、辣椒油、白芝麻",
-      "ready": false,
+      "ready": true,
       "sort_order": 22,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:52:35+00:00"
     },
     {
       "id": 27,
@@ -402,26 +346,12 @@
       "unit": "包",
       "qty": "",
       "note": "一次性消耗品",
-      "ready": false,
+      "ready": true,
       "sort_order": 28,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
-    },
-    {
-      "id": 33,
-      "name": "厨房纸巾",
-      "category": "其他",
-      "unit": "包",
-      "qty": "",
-      "note": "一次性消耗品",
-      "ready": false,
-      "sort_order": 29,
-      "editor": "大炮",
-      "version": 1,
-      "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T08:03:56+00:00"
     },
     {
       "id": 34,
@@ -430,40 +360,12 @@
       "unit": "包",
       "qty": "",
       "note": "一次性消耗品",
-      "ready": false,
+      "ready": true,
       "sort_order": 30,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
-    },
-    {
-      "id": 35,
-      "name": "大号垃圾袋",
-      "category": "其他",
-      "unit": "包",
-      "qty": "",
-      "note": "一次性消耗品",
-      "ready": false,
-      "sort_order": 31,
-      "editor": "大炮",
-      "version": 1,
-      "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
-    },
-    {
-      "id": 36,
-      "name": "锡纸（烧烤）",
-      "category": "其他",
-      "unit": "卷",
-      "qty": "",
-      "note": "一次性消耗品",
-      "ready": false,
-      "sort_order": 32,
-      "editor": "大炮",
-      "version": 1,
-      "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T08:03:45+00:00"
     },
     {
       "id": 37,
@@ -474,20 +376,6 @@
       "note": "现成串",
       "ready": false,
       "sort_order": 33,
-      "editor": "大炮",
-      "version": 1,
-      "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
-    },
-    {
-      "id": 38,
-      "name": "烤肠",
-      "category": "烧烤",
-      "unit": "根",
-      "qty": "15",
-      "note": "现成串",
-      "ready": false,
-      "sort_order": 34,
       "editor": "大炮",
       "version": 1,
       "created_at": "2026-12-23T09:30:37+00:00",
@@ -514,12 +402,12 @@
       "unit": "套",
       "qty": "1",
       "note": "烧烤酱、孜然粉、辣椒粉",
-      "ready": false,
+      "ready": true,
       "sort_order": 36,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:50:38+00:00"
     },
     {
       "id": 41,
@@ -528,26 +416,12 @@
       "unit": "盒",
       "qty": "3",
       "note": "荤菜",
-      "ready": false,
+      "ready": true,
       "sort_order": 37,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
-    },
-    {
-      "id": 42,
-      "name": "混合火锅丸子（鱼豆腐、贡丸等）",
-      "category": "火锅",
-      "unit": "g",
-      "qty": "800",
-      "note": "荤菜",
-      "ready": false,
-      "sort_order": 38,
-      "editor": "大炮",
-      "version": 1,
-      "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:28:10+00:00"
     },
     {
       "id": 43,
@@ -556,12 +430,12 @@
       "unit": "份",
       "qty": "",
       "note": "素菜",
-      "ready": false,
+      "ready": true,
       "sort_order": 39,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:28:36+00:00"
     },
     {
       "id": 44,
@@ -570,12 +444,12 @@
       "unit": "份",
       "qty": "",
       "note": "素菜",
-      "ready": false,
+      "ready": true,
       "sort_order": 40,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 4,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:29:01+00:00"
     },
     {
       "id": 45,
@@ -584,12 +458,12 @@
       "unit": "份",
       "qty": "",
       "note": "素菜",
-      "ready": false,
+      "ready": true,
       "sort_order": 41,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:28:59+00:00"
     },
     {
       "id": 46,
@@ -598,12 +472,12 @@
       "unit": "份",
       "qty": "",
       "note": "素菜",
-      "ready": false,
+      "ready": true,
       "sort_order": 42,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:24:17+00:00"
     },
     {
       "id": 47,
@@ -612,12 +486,12 @@
       "unit": "份",
       "qty": "",
       "note": "素菜",
-      "ready": false,
+      "ready": true,
       "sort_order": 43,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:23:58+00:00"
     },
     {
       "id": 48,
@@ -626,26 +500,390 @@
       "unit": "份",
       "qty": "",
       "note": "素菜",
-      "ready": false,
+      "ready": true,
       "sort_order": 44,
-      "editor": "大炮",
-      "version": 1,
+      "editor": "邹大炮",
+      "version": 2,
       "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "updated_at": "2026-12-24T07:23:49+00:00"
     },
     {
-      "id": 49,
+      "id": 50,
+      "name": "虾滑",
+      "category": "火锅",
+      "unit": "150g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 46,
+      "editor": "邹大炮",
+      "version": 3,
+      "created_at": "2026-12-24T07:04:10+00:00",
+      "updated_at": "2026-12-24T07:22:44+00:00"
+    },
+    {
+      "id": 51,
+      "name": "鱼丸",
+      "category": "火锅",
+      "unit": "120g/袋",
+      "qty": "5",
+      "note": "",
+      "ready": true,
+      "sort_order": 47,
+      "editor": "邹大炮",
+      "version": 3,
+      "created_at": "2026-12-24T07:04:22+00:00",
+      "updated_at": "2026-12-24T07:22:44+00:00"
+    },
+    {
+      "id": 52,
+      "name": "鱼籽福袋",
+      "category": "火锅",
+      "unit": "150g/袋",
+      "qty": "1",
+      "note": "",
+      "ready": true,
+      "sort_order": 48,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:06:00+00:00",
+      "updated_at": "2026-12-24T07:22:28+00:00"
+    },
+    {
+      "id": 53,
+      "name": "香菇丸",
+      "category": "火锅",
+      "unit": "118g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 49,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:06:26+00:00",
+      "updated_at": "2026-12-24T07:22:27+00:00"
+    },
+    {
+      "id": 54,
+      "name": "撒尿牛丸",
+      "category": "火锅",
+      "unit": "118g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 50,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:06:59+00:00",
+      "updated_at": "2026-12-24T07:22:29+00:00"
+    },
+    {
+      "id": 55,
+      "name": "亲亲肠",
+      "category": "火锅",
+      "unit": "120g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 51,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:07:30+00:00",
+      "updated_at": "2026-12-24T07:22:25+00:00"
+    },
+    {
+      "id": 56,
+      "name": "潮汕牛肉丸",
+      "category": "火锅",
+      "unit": "180g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 52,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:08:23+00:00",
+      "updated_at": "2026-12-24T07:22:24+00:00"
+    },
+    {
+      "id": 57,
+      "name": "潮汕牛筋丸",
+      "category": "火锅",
+      "unit": "180g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 53,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:08:55+00:00",
+      "updated_at": "2026-12-24T07:20:39+00:00"
+    },
+    {
+      "id": 58,
+      "name": "脆毛肚",
+      "category": "火锅",
+      "unit": "135g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 54,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:09:40+00:00",
+      "updated_at": "2026-12-24T07:22:22+00:00"
+    },
+    {
+      "id": 59,
+      "name": "白千层毛肚",
+      "category": "火锅",
+      "unit": "150g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 55,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:10:17+00:00",
+      "updated_at": "2026-12-24T07:22:22+00:00"
+    },
+    {
+      "id": 60,
+      "name": "鞭炮笋",
+      "category": "火锅",
+      "unit": "200g/袋",
+      "qty": "1",
+      "note": "",
+      "ready": true,
+      "sort_order": 56,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:12:11+00:00",
+      "updated_at": "2026-12-24T07:22:21+00:00"
+    },
+    {
+      "id": 61,
+      "name": "火锅川粉（宽粉）",
+      "category": "火锅",
+      "unit": "200g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 57,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:13:06+00:00",
+      "updated_at": "2026-12-24T07:22:21+00:00"
+    },
+    {
+      "id": 62,
+      "name": "糖蒜",
+      "category": "火锅",
+      "unit": "300g/袋",
+      "qty": "4",
+      "note": "",
+      "ready": true,
+      "sort_order": 58,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:13:37+00:00",
+      "updated_at": "2026-12-24T07:22:20+00:00"
+    },
+    {
+      "id": 63,
+      "name": "土豆粉",
+      "category": "火锅",
+      "unit": "300g/袋",
+      "qty": "1",
+      "note": "",
+      "ready": true,
+      "sort_order": 59,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:14:43+00:00",
+      "updated_at": "2026-12-24T07:22:19+00:00"
+    },
+    {
+      "id": 64,
+      "name": "筷子",
+      "category": "火锅",
+      "unit": "5双/袋",
+      "qty": "5",
+      "note": "",
+      "ready": true,
+      "sort_order": 60,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:17:08+00:00",
+      "updated_at": "2026-12-24T07:22:18+00:00"
+    },
+    {
+      "id": 65,
+      "name": "面巾纸",
+      "category": "其他",
+      "unit": "",
+      "qty": "",
+      "note": "",
+      "ready": true,
+      "sort_order": 61,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:18:47+00:00",
+      "updated_at": "2026-12-24T08:03:54+00:00"
+    },
+    {
+      "id": 66,
+      "name": "响铃卷",
+      "category": "火锅",
+      "unit": "120g/袋",
+      "qty": "2",
+      "note": "",
+      "ready": true,
+      "sort_order": 62,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:22:15+00:00",
+      "updated_at": "2026-12-24T07:22:17+00:00"
+    },
+    {
+      "id": 67,
       "name": "腐竹",
       "category": "火锅",
+      "unit": "108g/袋",
+      "qty": "1",
+      "note": "",
+      "ready": true,
+      "sort_order": 63,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:23:25+00:00",
+      "updated_at": "2026-12-24T07:23:29+00:00"
+    },
+    {
+      "id": 70,
+      "name": "牛肉串",
+      "category": "烧烤",
       "unit": "份",
-      "qty": "",
-      "note": "干货",
-      "ready": false,
-      "sort_order": 45,
-      "editor": "大炮",
-      "version": 1,
-      "created_at": "2026-12-23T09:30:37+00:00",
-      "updated_at": "2026-12-23T09:30:37+00:00"
+      "qty": "2",
+      "note": "10串/份，袋装约150g，团购2单",
+      "ready": true,
+      "sort_order": 64,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:30+00:00",
+      "updated_at": "2026-12-24T07:45:31+00:00"
+    },
+    {
+      "id": 71,
+      "name": "羊肉串",
+      "category": "烧烤",
+      "unit": "份",
+      "qty": "4",
+      "note": "10串/份，袋装约150g，2份/单×2单",
+      "ready": true,
+      "sort_order": 65,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:30+00:00",
+      "updated_at": "2026-12-24T07:45:32+00:00"
+    },
+    {
+      "id": 72,
+      "name": "奥尔良掌中宝",
+      "category": "烧烤",
+      "unit": "份",
+      "qty": "2",
+      "note": "8串/份，袋装约128g，团购2单",
+      "ready": true,
+      "sort_order": 66,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:30+00:00",
+      "updated_at": "2026-12-24T07:45:32+00:00"
+    },
+    {
+      "id": 73,
+      "name": "鱼豆腐串",
+      "category": "烧烤",
+      "unit": "份",
+      "qty": "2",
+      "note": "8串/份，袋装约200g，团购2单",
+      "ready": true,
+      "sort_order": 67,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:30+00:00",
+      "updated_at": "2026-12-24T07:45:32+00:00"
+    },
+    {
+      "id": 74,
+      "name": "劲烤大面筋",
+      "category": "烧烤",
+      "unit": "份",
+      "qty": "2",
+      "note": "5串/份，袋装约250g，团购2单",
+      "ready": true,
+      "sort_order": 68,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:31+00:00",
+      "updated_at": "2026-12-24T07:45:33+00:00"
+    },
+    {
+      "id": 75,
+      "name": "黄金玉米粒小串",
+      "category": "烧烤",
+      "unit": "份",
+      "qty": "2",
+      "note": "20串/份，袋装约100g，团购2单",
+      "ready": true,
+      "sort_order": 69,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:31+00:00",
+      "updated_at": "2026-12-24T07:45:33+00:00"
+    },
+    {
+      "id": 76,
+      "name": "奶香馒头",
+      "category": "烧烤",
+      "unit": "份",
+      "qty": "2",
+      "note": "6串/份，袋装约204g，团购2单",
+      "ready": true,
+      "sort_order": 70,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:31+00:00",
+      "updated_at": "2026-12-24T07:45:33+00:00"
+    },
+    {
+      "id": 77,
+      "name": "鸡肉制品串（2选1）",
+      "category": "烧烤",
+      "unit": "份",
+      "qty": "2",
+      "note": "41串/份（噶噶鸡小串、川香鸡柳），袋装约350g，团购2单",
+      "ready": true,
+      "sort_order": 71,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:31+00:00",
+      "updated_at": "2026-12-24T07:45:33+00:00"
+    },
+    {
+      "id": 78,
+      "name": "德式烤肠（赠品）",
+      "category": "烧烤",
+      "unit": "根",
+      "qty": "8",
+      "note": "赠品三选一选烤肠，4根/单×2单",
+      "ready": true,
+      "sort_order": 72,
+      "editor": "邹大炮",
+      "version": 2,
+      "created_at": "2026-12-24T07:42:31+00:00",
+      "updated_at": "2026-12-24T07:45:34+00:00"
     }
   ],
   "units": [
@@ -665,7 +903,17 @@
     "g",
     "包",
     "卷",
-    "根"
+    "根",
+    "150g/袋",
+    "120g/袋",
+    "118g/袋",
+    "180g/袋",
+    "135g/袋",
+    "200g/袋",
+    "300g/袋",
+    "5双/袋",
+    "340g/一罐",
+    "108g/袋"
   ],
   "logs": [
     {
@@ -1147,6 +1395,854 @@
       "target": "测试单位",
       "detail": "",
       "created_at": "2026-12-24T00:56:57+00:00"
+    },
+    {
+      "id": 65,
+      "editor": "邹大炮",
+      "action": "编辑",
+      "target": "[火锅] 肥牛卷",
+      "detail": "单位：g → 斤；数量：1000 → 3",
+      "created_at": "2026-12-24T02:19:16+00:00"
+    },
+    {
+      "id": 66,
+      "editor": "邹大炮",
+      "action": "编辑",
+      "target": "[火锅] 肥羊卷",
+      "detail": "单位：g → 斤；数量：800 → 3",
+      "created_at": "2026-12-24T02:19:54+00:00"
+    },
+    {
+      "id": 67,
+      "editor": "邹大炮",
+      "action": "编辑",
+      "target": "[火锅] 毛肚",
+      "detail": "数量：空 → 1",
+      "created_at": "2026-12-24T02:20:02+00:00"
+    },
+    {
+      "id": 68,
+      "editor": "邹大炮",
+      "action": "编辑",
+      "target": "[火锅] 宽粉",
+      "detail": "数量：空 → 1",
+      "created_at": "2026-12-24T02:20:40+00:00"
+    },
+    {
+      "id": 69,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[火锅] 牛眼肉",
+      "detail": "",
+      "created_at": "2026-12-24T07:01:07+00:00"
+    },
+    {
+      "id": 70,
+      "editor": "邹大炮",
+      "action": "编辑",
+      "target": "[火锅] 火锅底料(名扬)",
+      "detail": "名称：火锅底料 → 火锅底料(名扬)；数量：3 → 2",
+      "created_at": "2026-12-24T07:01:54+00:00"
+    },
+    {
+      "id": 71,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 虾丸",
+      "detail": "单位:g / 数量:150",
+      "created_at": "2026-12-24T07:04:10+00:00"
+    },
+    {
+      "id": 72,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 鱼丸",
+      "detail": "单位:g / 数量:120",
+      "created_at": "2026-12-24T07:04:22+00:00"
+    },
+    {
+      "id": 73,
+      "editor": "邹大炮",
+      "action": "编辑",
+      "target": "[火锅] 虾滑",
+      "detail": "名称：虾丸 → 虾滑；单位：g → 150g/袋；数量：150 → 2",
+      "created_at": "2026-12-24T07:05:15+00:00"
+    },
+    {
+      "id": 74,
+      "editor": "邹大炮",
+      "action": "编辑",
+      "target": "[火锅] 鱼丸",
+      "detail": "单位：g → 120g/袋；数量：120 → 5",
+      "created_at": "2026-12-24T07:05:25+00:00"
+    },
+    {
+      "id": 75,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 鱼籽福袋",
+      "detail": "单位:150g/袋 / 数量:1",
+      "created_at": "2026-12-24T07:06:00+00:00"
+    },
+    {
+      "id": 76,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 香菇丸",
+      "detail": "单位:118g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:06:26+00:00"
+    },
+    {
+      "id": 77,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 撒尿牛丸",
+      "detail": "单位:118g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:06:59+00:00"
+    },
+    {
+      "id": 78,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 亲亲肠",
+      "detail": "单位:120g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:07:30+00:00"
+    },
+    {
+      "id": 79,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 潮汕牛肉丸",
+      "detail": "单位:180g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:08:23+00:00"
+    },
+    {
+      "id": 80,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 潮汕牛筋丸",
+      "detail": "单位:180g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:08:55+00:00"
+    },
+    {
+      "id": 81,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 脆毛肚",
+      "detail": "单位:135g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:09:40+00:00"
+    },
+    {
+      "id": 82,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 白千层毛肚",
+      "detail": "单位:150g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:10:17+00:00"
+    },
+    {
+      "id": 83,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 鞭炮笋",
+      "detail": "单位:200g/袋 / 数量:1",
+      "created_at": "2026-12-24T07:12:11+00:00"
+    },
+    {
+      "id": 84,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 火锅川粉（宽粉）",
+      "detail": "单位:200g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:13:06+00:00"
+    },
+    {
+      "id": 85,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 糖蒜",
+      "detail": "单位:300g/袋 / 数量:4",
+      "created_at": "2026-12-24T07:13:37+00:00"
+    },
+    {
+      "id": 86,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 土豆粉",
+      "detail": "单位:300g/袋 / 数量:1",
+      "created_at": "2026-12-24T07:14:43+00:00"
+    },
+    {
+      "id": 87,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 筷子",
+      "detail": "单位:5双/袋 / 数量:5",
+      "created_at": "2026-12-24T07:17:08+00:00"
+    },
+    {
+      "id": 88,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[其他] 面巾纸",
+      "detail": "",
+      "created_at": "2026-12-24T07:18:47+00:00"
+    },
+    {
+      "id": 89,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 毛肚",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:19:35+00:00"
+    },
+    {
+      "id": 90,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[火锅] 毛肚",
+      "detail": "",
+      "created_at": "2026-12-24T07:19:37+00:00"
+    },
+    {
+      "id": 91,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 宽粉",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:19:38+00:00"
+    },
+    {
+      "id": 92,
+      "editor": "邹大炮",
+      "action": "编辑",
+      "target": "[火锅] 午餐肉",
+      "detail": "单位：盒 → 340g/一罐；数量：2 → 1",
+      "created_at": "2026-12-24T07:20:14+00:00"
+    },
+    {
+      "id": 93,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 午餐肉",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:20:15+00:00"
+    },
+    {
+      "id": 94,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 潮汕牛筋丸",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:20:39+00:00"
+    },
+    {
+      "id": 95,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[火锅] 牛筋丸",
+      "detail": "",
+      "created_at": "2026-12-24T07:20:44+00:00"
+    },
+    {
+      "id": 96,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 响铃卷",
+      "detail": "单位:120g/袋 / 数量:2",
+      "created_at": "2026-12-24T07:22:15+00:00"
+    },
+    {
+      "id": 97,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 响铃卷",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:17+00:00"
+    },
+    {
+      "id": 98,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 筷子",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:18+00:00"
+    },
+    {
+      "id": 99,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 土豆粉",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:19+00:00"
+    },
+    {
+      "id": 100,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 糖蒜",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:20+00:00"
+    },
+    {
+      "id": 101,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 火锅川粉（宽粉）",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:21+00:00"
+    },
+    {
+      "id": 102,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 鞭炮笋",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:21+00:00"
+    },
+    {
+      "id": 103,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 白千层毛肚",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:22+00:00"
+    },
+    {
+      "id": 104,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 脆毛肚",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:22+00:00"
+    },
+    {
+      "id": 105,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 潮汕牛肉丸",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:24+00:00"
+    },
+    {
+      "id": 106,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 亲亲肠",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:25+00:00"
+    },
+    {
+      "id": 107,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 香菇丸",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:27+00:00"
+    },
+    {
+      "id": 108,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 鱼籽福袋",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:28+00:00"
+    },
+    {
+      "id": 109,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 撒尿牛丸",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:29+00:00"
+    },
+    {
+      "id": 110,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 鱼丸",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:44+00:00"
+    },
+    {
+      "id": 111,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 虾滑",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:22:44+00:00"
+    },
+    {
+      "id": 112,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[火锅] 腐竹",
+      "detail": "单位:108g/袋 / 数量:1",
+      "created_at": "2026-12-24T07:23:25+00:00"
+    },
+    {
+      "id": 113,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 腐竹",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:23:29+00:00"
+    },
+    {
+      "id": 114,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[火锅] 腐竹",
+      "detail": "",
+      "created_at": "2026-12-24T07:23:33+00:00"
+    },
+    {
+      "id": 115,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 嫩豆腐",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:23:49+00:00"
+    },
+    {
+      "id": 116,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 白萝卜",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:23:58+00:00"
+    },
+    {
+      "id": 117,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 土豆",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:24:17+00:00"
+    },
+    {
+      "id": 118,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 油麦菜",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:25:24+00:00"
+    },
+    {
+      "id": 119,
+      "editor": "邹大炮",
+      "action": "取消已准备好",
+      "target": "[火锅] 油麦菜",
+      "detail": "已准备好：是 → 否",
+      "created_at": "2026-12-24T07:25:29+00:00"
+    },
+    {
+      "id": 120,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[火锅] 混合火锅丸子（鱼豆腐、贡丸等）",
+      "detail": "",
+      "created_at": "2026-12-24T07:25:52+00:00"
+    },
+    {
+      "id": 121,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 金针菇",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:26:58+00:00"
+    },
+    {
+      "id": 122,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 平菇",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:27:17+00:00"
+    },
+    {
+      "id": 123,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 藕",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:27:27+00:00"
+    },
+    {
+      "id": 124,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 冻豆腐",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:27:34+00:00"
+    },
+    {
+      "id": 125,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 鱼豆腐",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:28:05+00:00"
+    },
+    {
+      "id": 126,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 鸭血",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:28:10+00:00"
+    },
+    {
+      "id": 127,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 娃娃菜",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:28:36+00:00"
+    },
+    {
+      "id": 128,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 生菜",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:28:59+00:00"
+    },
+    {
+      "id": 129,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 油麦菜",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:29:01+00:00"
+    },
+    {
+      "id": 130,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 豆腐皮",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:29:34+00:00"
+    },
+    {
+      "id": 131,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 火锅底料(名扬)",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:30:47+00:00"
+    },
+    {
+      "id": 132,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 鸡小串",
+      "detail": "数量:1",
+      "created_at": "2026-12-24T07:32:01+00:00"
+    },
+    {
+      "id": 133,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 玉米粒",
+      "detail": "数量:2",
+      "created_at": "2026-12-24T07:32:23+00:00"
+    },
+    {
+      "id": 134,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 玉米粒",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:32:25+00:00"
+    },
+    {
+      "id": 135,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 鸡小串",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:32:27+00:00"
+    },
+    {
+      "id": 136,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[烧烤] 羊肉串",
+      "detail": "",
+      "created_at": "2026-12-24T07:42:29+00:00"
+    },
+    {
+      "id": 137,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[烧烤] 烤肠",
+      "detail": "",
+      "created_at": "2026-12-24T07:42:29+00:00"
+    },
+    {
+      "id": 138,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[烧烤] 鸡小串",
+      "detail": "",
+      "created_at": "2026-12-24T07:42:30+00:00"
+    },
+    {
+      "id": 139,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[烧烤] 玉米粒",
+      "detail": "",
+      "created_at": "2026-12-24T07:42:30+00:00"
+    },
+    {
+      "id": 140,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 牛肉串",
+      "detail": "单位:份 / 数量:2 / 备注:10串/份，袋装约150g，团购2单",
+      "created_at": "2026-12-24T07:42:30+00:00"
+    },
+    {
+      "id": 141,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 羊肉串",
+      "detail": "单位:份 / 数量:4 / 备注:10串/份，袋装约150g，2份/单×2单",
+      "created_at": "2026-12-24T07:42:30+00:00"
+    },
+    {
+      "id": 142,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 奥尔良掌中宝",
+      "detail": "单位:份 / 数量:2 / 备注:8串/份，袋装约128g，团购2单",
+      "created_at": "2026-12-24T07:42:30+00:00"
+    },
+    {
+      "id": 143,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 鱼豆腐串",
+      "detail": "单位:份 / 数量:2 / 备注:8串/份，袋装约200g，团购2单",
+      "created_at": "2026-12-24T07:42:30+00:00"
+    },
+    {
+      "id": 144,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 劲烤大面筋",
+      "detail": "单位:份 / 数量:2 / 备注:5串/份，袋装约250g，团购2单",
+      "created_at": "2026-12-24T07:42:31+00:00"
+    },
+    {
+      "id": 145,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 黄金玉米粒小串",
+      "detail": "单位:份 / 数量:2 / 备注:20串/份，袋装约100g，团购2单",
+      "created_at": "2026-12-24T07:42:31+00:00"
+    },
+    {
+      "id": 146,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 奶香馒头",
+      "detail": "单位:份 / 数量:2 / 备注:6串/份，袋装约204g，团购2单",
+      "created_at": "2026-12-24T07:42:31+00:00"
+    },
+    {
+      "id": 147,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 鸡肉制品串（2选1）",
+      "detail": "单位:份 / 数量:2 / 备注:41串/份（噶噶鸡小串、川香鸡柳），袋装约350g，团购2单",
+      "created_at": "2026-12-24T07:42:31+00:00"
+    },
+    {
+      "id": 148,
+      "editor": "邹大炮",
+      "action": "新增",
+      "target": "[烧烤] 德式烤肠（赠品）",
+      "detail": "单位:根 / 数量:8 / 备注:赠品三选一选烤肠，4根/单×2单",
+      "created_at": "2026-12-24T07:42:31+00:00"
+    },
+    {
+      "id": 149,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 牛肉串",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:31+00:00"
+    },
+    {
+      "id": 150,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 羊肉串",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:32+00:00"
+    },
+    {
+      "id": 151,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 奥尔良掌中宝",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:32+00:00"
+    },
+    {
+      "id": 152,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 鱼豆腐串",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:32+00:00"
+    },
+    {
+      "id": 153,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 劲烤大面筋",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:33+00:00"
+    },
+    {
+      "id": 154,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 黄金玉米粒小串",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:33+00:00"
+    },
+    {
+      "id": 155,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 奶香馒头",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:33+00:00"
+    },
+    {
+      "id": 156,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 鸡肉制品串（2选1）",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:33+00:00"
+    },
+    {
+      "id": 157,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 德式烤肠（赠品）",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:45:34+00:00"
+    },
+    {
+      "id": 158,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[其他] 一次性碗、餐盘、纸杯、筷子",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:47:01+00:00"
+    },
+    {
+      "id": 159,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 烤韭菜",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:47:46+00:00"
+    },
+    {
+      "id": 160,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[烧烤] 烧烤调味",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:50:38+00:00"
+    },
+    {
+      "id": 161,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[其他] 饺子蘸料",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T07:52:35+00:00"
+    },
+    {
+      "id": 162,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[其他] 调好成品饺子馅",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T08:02:57+00:00"
+    },
+    {
+      "id": 163,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[其他] 饺子皮",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T08:02:58+00:00"
+    },
+    {
+      "id": 164,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[其他] 厨房纸巾",
+      "detail": "",
+      "created_at": "2026-12-24T08:03:27+00:00"
+    },
+    {
+      "id": 165,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[其他] 湿巾",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T08:03:45+00:00"
+    },
+    {
+      "id": 166,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[其他] 大号垃圾袋",
+      "detail": "",
+      "created_at": "2026-12-24T08:03:48+00:00"
+    },
+    {
+      "id": 167,
+      "editor": "邹大炮",
+      "action": "删除",
+      "target": "[其他] 锡纸（烧烤）",
+      "detail": "",
+      "created_at": "2026-12-24T08:03:52+00:00"
+    },
+    {
+      "id": 168,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[其他] 面巾纸",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T08:03:54+00:00"
+    },
+    {
+      "id": 169,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[其他] 一次性食品手套",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T08:03:56+00:00"
+    },
+    {
+      "id": 170,
+      "editor": "邹大炮",
+      "action": "标记已准备好",
+      "target": "[火锅] 火锅蘸料",
+      "detail": "已准备好：否 → 是",
+      "created_at": "2026-12-24T08:04:06+00:00"
     }
   ],
   "seeded": true
